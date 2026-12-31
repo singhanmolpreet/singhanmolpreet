@@ -63,10 +63,10 @@
 
 ### 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=singhanmolpreet&theme=dark&hide_border=false&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=singhanmolpreet&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="165" alt="Top Languages" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=singhanmolpreet&theme=dark&hide_border=false&v=2" alt="GitHub Streak" />
