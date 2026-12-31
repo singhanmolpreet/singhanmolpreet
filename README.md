@@ -72,4 +72,4 @@
   <img src="https://komarev.com/ghpvc/?username=singhanmolpreet&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" />
 </p>
 
-<p align="center"><i>⭐️ Thanks for stopping by — feel free to connect on LinkedIn!</i></p>
+<p align="center"><i>⭐️ Thanks for stopping by — feel free to connect on LinkedIn!</i></p> 
