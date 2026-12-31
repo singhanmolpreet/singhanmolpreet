@@ -13,17 +13,17 @@
 
 ---
 
-### 💫 About Me
+### About Me
 
-- 🔭 Deep-diving into **Applied Machine Learning, Deep Learning, and statistical modeling** for healthcare & finance
-- 🧠 Building **scalable, production-ready predictive models** and end-to-end intelligent systems
-- 📊 Working across the full ML lifecycle — from data engineering and modeling to evaluation and deployment
-- 🌱 Implementing foundational algorithms from scratch and exploring new architectures and papers
-- ⚡ Fun fact: I enjoy turning messy real-world data into clean models that actually ship
+- Deep-diving into **Applied Machine Learning, Deep Learning, and statistical modeling** for healthcare & finance
+- Building **scalable, production-ready predictive models** and end-to-end intelligent systems
+- Working across the full ML lifecycle — from data engineering and modeling to evaluation and deployment
+- Implementing foundational algorithms from scratch and exploring new architectures and papers
+- Fun fact: I enjoy turning messy real-world data into clean models that actually ship
 
 ---
 
-### 💻 Tech Stack
+### Tech Stack
 
 **Languages & Web**
 <p align="left">
@@ -61,7 +61,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <!-- <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=singhanmolpreet&theme=dark&hide_border=false&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
